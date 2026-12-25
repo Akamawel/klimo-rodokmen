@@ -12,6 +12,6 @@ Stránka na GitHub Pages je verejná aj vtedy, keď je repozitár súkromný. Vy
 
 ## Čím sa líši od verzie na počítači
 
-Obsah je rovnaký. Kód je rozdelený po častiach, stará mapa je rozrezaná na dlaždice a výrezy zápisov sú samostatné obrázky, takže sa sťahuje len to, čo je práve na obrazovke.
+Texty sú rovnaké. Výrezy z archívov pribudnuté vo verzii 1.4 tu nie sú, namiesto nich je prepis, preklad a odkaz na prameň. Kód je rozdelený po častiach, stará mapa je rozrezaná na dlaždice a výrezy zápisov sú samostatné obrázky, takže sa sťahuje len to, čo je práve na obrazovke.
 
 Súbory sa neupravujú ručne. Vytvára ich v portáli príkaz `node scripts/web.mjs` z tých istých zdrojov ako miestnu verziu.
